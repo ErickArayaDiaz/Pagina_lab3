@@ -172,10 +172,6 @@ frontend/
 ## Mejoras visuales
 
 - Dashboard centrado con **marco blanco**, sombra y bordes redondeados.
-- Inputs y botones con colores diferenciados:
-  - Azul: agregar tarea
-  - Rojo: eliminar / logout
-  - Verde: registrar usuario
 - Contadores visuales para "Sin iniciar" y "Completadas".
 - Tareas completadas aparecen con **line-through** y color gris.
 

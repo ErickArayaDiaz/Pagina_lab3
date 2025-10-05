@@ -6,7 +6,7 @@ Aplicación web para gestión de tareas con autenticación de usuarios. Permite 
 
 ## Demo
 
-![Pantalla principal](docs/screenshots/dashboard.png)
+losineto por falta de imagene spor que no me dio , ya que me dio problema  a la hora de hacer un vusal simple antes de que explote por el backend teine mucho margen de mejora
 
 - Interfaz limpia y modular.
 - Dashboard con tareas: "Sin iniciar" y "Completadas".

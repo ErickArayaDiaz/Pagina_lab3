@@ -29,7 +29,7 @@ losineto por falta de imagene spor que no me dio , ya que me dio problema  a la 
 ### 1. Clonar repositorio
 
 ```bash
-git clone https://github.com/usuario/task-management-app.git
+git clone https://github.com/ErickArayaDiaz/Pagina_lab3.git
 cd task-management-app
 ```
 
